@@ -32,7 +32,7 @@ public class ZombieClient implements ClientModInitializer {
         Config.load();
         Badges.register();
         menuKey = KeyBindingHelper.registerKeyBinding(new KeyMapping("Open Zombie Client",
-                InputConstants.Type.KEYSYM, GLFW.GLFW_KEY_RIGHT_SHIFT, "Zombie Client"));
+                InputConstants.Type.KEYSYM, GLFW.GLFW_KEY_Z, "Zombie Client"));
         zoomKey = KeyBindingHelper.registerKeyBinding(new KeyMapping("Zoom",
                 InputConstants.Type.KEYSYM, GLFW.GLFW_KEY_C, "Zombie Client"));
         ClientTickEvents.END_CLIENT_TICK.register(this::tick);

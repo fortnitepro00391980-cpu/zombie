@@ -21,7 +21,7 @@ public class MenuScreen extends Screen {
     private static final String[][] PROFILES = {
             {"Default", "FPS, coordinates and zoom"},
             {"Full HUD", "Turns on every on-screen item"},
-            {"Clean", "Hides all on-screen items"};
+            {"Clean", "Hides all on-screen items"}};
 
     private String tab = "Modules", category = "Visual", search = "";
     private boolean inUseOnly;
